@@ -98,9 +98,9 @@ Open `Restaurant.html` in your web browser.
 
 Add screenshots of the following application pages:
 
-- Login and Signup Page (Login Page.PNG)
-- Restaurant Homepage (Homepage.PNG)
-- Food Menu
+- Login and Signup Page (Login Page.png)
+- Restaurant Homepage (Homepage.png)
+- Food Menu (Foodmenu.png)
 
 ## 9\. Author
 
