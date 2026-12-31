@@ -100,7 +100,7 @@ Add screenshots of the following application pages:
 
 - Login and Signup Page (Login Page.png)
 - Restaurant Homepage (Homepage.png)
-- Food Menu (Foodmenu.png)
+- Food Menu (Foodmenu.png.jpg)
 
 ## 9\. Author
 
