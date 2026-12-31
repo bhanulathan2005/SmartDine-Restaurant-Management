@@ -97,10 +97,12 @@ Open `Restaurant.html` in your web browser.
 ## 8\. Application Screenshots
 
 Add screenshots of the following application pages:
-
-- Login and Signup Page (Login Page.png)
-- Restaurant Homepage (Homepage.png)
-- Food Menu (Foodmenu.png.jpg)
+### Login and Signup Page 
+![Login Page](Login%20Page.png)
+### Restaurant Homepage
+![Homepage](Homepage.png)
+### Food Menu 
+![Food Menu](Foodmenu.png.jpg)
 
 ## 9\. Author
 
